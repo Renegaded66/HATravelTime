@@ -1,11 +1,11 @@
 name: "Travel Time"
 description: "Scrapes Google Maps for travel times and serves them to the Travel Time integration."
-version: "1.1.0"
+version: "1.1.1"
 slug: "travel_time"
 init: false
 startup: application
 boot: auto
-watchdog: true
+watchdog: "http://[HOST]:[PORT:6730]/health"
 host_network: true
 ports:
   6730/tcp: 6730

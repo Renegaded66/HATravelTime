@@ -11,7 +11,7 @@ from flask import Flask, jsonify, request
 import re
 import urllib.parse
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 app = Flask(__name__)
 
